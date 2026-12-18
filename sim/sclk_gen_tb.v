@@ -35,8 +35,12 @@ module sclk_gen_tb;
     end
 
     initial begin
+`ifdef VCD_FILE
+        $dumpfile(`VCD_FILE);
+`else
         $dumpfile("build/sclk_tb.vcd");
-        $dumpvars(0);
+`endif
+        $dumpvars(0, sclk_gen_tb);
     end
     
 endmodule
