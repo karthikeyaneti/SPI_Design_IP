@@ -2,3 +2,4 @@
 *.vvp
 *.json
 flow/
+build/
